@@ -1,5 +1,7 @@
 Butter paneer is a staple of Indian cuisine, loved for its creamy texture and rich, subtle flavours. For those searching for a [near me indian restaurant](https://maps.app.goo.gl/EQ7pef7FyrrjpApH7), knowing the right accompaniments can transform this dish into a complete and satisfying meal.
 
+![Untitled design - 2025-09-15T100649 010](https://github.com/user-attachments/assets/e797a43e-4b01-4a14-b50f-b2aa97fa8f8c)
+
 ## Exploring Butter Paneer Flavours
 
 The dish features soft paneer cubes simmered in a tomato-based sauce enriched with butter and cream. Its mildly sweet, slightly tangy taste makes it adaptable to a variety of sides. Selecting complementary items enhances the overall flavour without overpowering the palate. Pairing thoughtfully ensures a balanced taste that is both indulgent and enjoyable. Subtle spices like fenugreek or mild chilli can also add depth, creating a richer, more layered experience. The aroma of freshly cooked butter paneer can instantly enhance appetite and set the tone for a memorable meal. Adding a hint of freshly ground black pepper or a sprinkle of dried herbs can further elevate the flavour profile.
